@@ -51,18 +51,12 @@ export default function Hero() {
         >
           Utkarsh<br />Kushwaha
         </motion.h1>
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            className="mt-24 w-full border-t border-white/8 pt-8 flex flex-col md:flex-row justify-center md:justify-between items-center gap-4 text-[10px] text-muted/50 uppercase tracking-widest font-sans"
-          >
         <motion.div
           className="flex flex-col items-center gap-6"
         >
           {/* Optional brief description for larger screens */}
           <p className="font-general text-muted text-sm max-w-xs leading-relaxed uppercase tracking-widest hidden sm:block">
-            Building digital experiences &amp; exploring the internet's edges.
+            Building digital experiences &amp; exploring the internet&apos;s edges.
           </p>
 
           {/* Scroll indicator */}
