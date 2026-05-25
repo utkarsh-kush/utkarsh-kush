@@ -42,8 +42,20 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.5 }}
           className="mx-auto mb-8 flex items-center justify-center"
         >
-          {/* Decorative premium element – a solid accent circle (replace with anime image later) */}
-          <div className="w-48 h-48 bg-accent rounded-full"></div>
+          {/* Animated Anime Character */}
+          <motion.div 
+            animate={{ y: [-8, 8, -8] }}
+            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+            className="w-48 h-48 sm:w-56 sm:h-56 relative rounded-full overflow-hidden border-2 border-accent/30 shadow-[0_0_30px_rgba(212,175,55,0.15)] bg-accent/5"
+          >
+            <Image
+              src="/images/hero-anime.png"
+              alt="Anime Character"
+              fill
+              className="object-cover object-top scale-110"
+              priority
+            />
+          </motion.div>
         </motion.div>
         <motion.h1
           variants={fadeUp}
