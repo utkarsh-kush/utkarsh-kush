@@ -42,9 +42,10 @@ export default function Work() {
               </h3>
 
               <p className="text-muted text-sm font-sans max-w-sm leading-relaxed">
-                An online learning platform helping students access quality
-                educational resources. Involved in product strategy, design
-                direction, and platform growth.
+                Study Ocean built for needy student , who dont have 
+                enough money to purchase paid courses.we provide same
+                features same as original platform.
+                VISIT ONCE.
               </p>
             </div>
 
