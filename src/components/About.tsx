@@ -142,8 +142,8 @@ export default function About() {
               transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
               className="absolute bottom-4 left-4 sm:left-0 bg-background border border-white/10 rounded-2xl px-4 py-3 flex flex-col gap-1 shadow-xl"
             >
-              <span className="text-xs text-muted uppercase tracking-widest">Currently</span>
-              <span className="text-sm font-display font-medium text-foreground">Exploring the Web</span>
+              <span className="text-xs text-muted uppercase tracking-widest">Working AT</span>
+              <span className="text-sm font-display font-medium text-foreground">Cyber-SECURITY</span>
             </motion.div>
           </motion.div>
 
