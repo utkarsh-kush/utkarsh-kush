@@ -68,7 +68,7 @@ export default function Hero() {
         >
           {/* Optional brief description for larger screens */}
           <p className="font-general text-muted text-sm max-w-xs leading-relaxed uppercase tracking-widest hidden sm:block">
-            Building digital experiences &amp; exploring the internet&apos;s edges.
+            Building digital experiences &amp; exploring the CYBER WORLD.
           </p>
 
           {/* Scroll indicator */}
