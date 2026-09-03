@@ -73,7 +73,7 @@ export default function Contact() {
           className="mt-24 w-full border-t border-white/8 pt-8 flex flex-col sm:flex-row justify-center sm:justify-between items-center gap-3 text-[10px] text-muted/50 uppercase tracking-widest font-sans"
         >
           <p>© {new Date().getFullYear()} Utkarsh Kushwaha</p>
-          <p>Next.js · Framer Motion · Lenis</p>
+          <p>Cheetah Hi Kahde 🐯</p>
         </motion.div>
       </div>
     </section>
